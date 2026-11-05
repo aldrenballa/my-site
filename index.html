@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AldreN SALADAR BALLA</title>
+<meta name="description" content="Contact details for Aldren Saladar Balla, Santo Niño, South Cotabato.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #eef2f4;
+    --ink: #10202b;
+    --muted: #53636f;
+    --line: #cfd8de;
+    --orange: #ff6a13;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1a22;
+      --ink: #eaf0f3;
+      --muted: #92a4af;
+      --line: #25363f;
+      --orange: #ff8a3d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { height: 100%; }
+  body {
+    margin: 0;
+    min-height: 100%;
+    display: flex;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    width: 100%;
+    max-width: 36rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  h1 {
+    margin: 0 0 2rem;
+    padding-left: 1rem;
+    border-left: 0.3rem solid var(--orange);
+    font-size: clamp(2rem, 8vw, 3.25rem);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  dl {
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    gap: 0.25rem 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  .phones a { display: block; }
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 0.15em;
+    text-underline-offset: 0.2em;
+  }
+  a:hover { text-decoration-thickness: 0.25em; }
+  a:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  footer {
+    margin-top: 2rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  @media (max-width: 30rem) {
+    .row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>ALDREN SALADAR BALLA</h1>
+
+  <dl>
+    <div class="row">
+      <dt>Email</dt>
+      <dd><a href="mailto:aldrenballa@proton.me">aldrenballa@proton.me</a></dd>
+    </div>
+    <div class="row">
+      <dt>Phone</dt>
+      <dd class="phones">
+        <a href="tel:+639397637954">0939 763 7954</a>
+        <a href="tel:+639099219233">0909 921 9233</a>
+      </dd>
+    </div>
+    <div class="row">
+      <dt>Address</dt>
+      <dd>Santo Niño, South Cotabato</dd>
+    </div>
+  </dl>
+
+  <footer>Served from GitLab free account</footer>
+</main>
+</body>
+</html>
